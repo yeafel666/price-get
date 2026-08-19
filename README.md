@@ -1,3 +1,5 @@
+
+
 # price-get
 对网易buff、igxe、C5等饰品交易平台csgo饰品价格与其他属性进行定时爬取
 
@@ -15,10 +17,8 @@ Igxe平台无需任何配置。
 
 
 
-
 ## 项目架构
 本项目使用java语言开发，使用springBoot框架作为骨架。使用mysql5.7版本作为数据库。
-
 
 
 
@@ -82,7 +82,7 @@ SET FOREIGN_KEY_CHECKS = 1;
 
 ## 关于cookie
 在application-dev.yml(开发环境)文件或者application-pro.yml(线上环境)下的yeafel.cookie和yeafel.c5cookie配置自己账号登录之后的网易buff的cookie和c5cookie (igxe不需要配置)
-,如您有服务器可修改 application-pro.yml的mysql地址为您线上服务器，application.yml下active切换为prod即可。
+,如您有服务器可修改 application-pro.yml的mysql地址为您线上服务器，并在application-pro.yml中补充yeafel.cookie和yeafel.c5cookie配置，application.yml下active切换为prod即可。
 cookie配置例如:
 ```
 yeafel:
